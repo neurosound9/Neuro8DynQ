@@ -15,13 +15,6 @@ An 8-band dynamic equalizer (VST3). Every band has its own detector and acts as 
 - Zero latency. With all bands off or at 0 dB the output is bit-identical to the input.
 - There is also a small hidden surprise at extreme ratios.
 
-## Download
-
-Get the latest build from the [Releases](../../releases) page: `Neuro8DynQ-VST3-win64-v0.1.0.zip`.
-Unzip it and copy `Neuro8DynQ.vst3` to `C:\Program Files\Common Files\VST3\` (administrator rights needed), then rescan plugins in your DAW.
-
-For an external sidechain, pick the source in the Sidechain section of the plugin's track in Ableton, or Key Input in Pro Tools.
-
 ## Status
 
 - Windows 64-bit, VST3 only. Version 0.1.0 is an early release.
